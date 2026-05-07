@@ -1,0 +1,14 @@
+
+<html>
+<head>
+    <link rel="stylesheet" href="/styles.css">
+    <div th:insert="navigation/userNav.html"></div>
+</head>
+<center>
+    <div class="card w-50 mt-5">
+        <div class="card-body">
+            <h2 class="display-3" th:text="'Welcome' + ' ' +  ${user.name}"></h2>
+        </div>
+    </div>
+</center>
+</html>

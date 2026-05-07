@@ -1,0 +1,51 @@
+# Maven build output
+/target/
+
+# Eclipse files
+/.classpath
+/.project
+/.settings/
+
+# IntelliJ IDEA
+*.iml
+*.iws
+*.ipr
+/.idea/
+out/
+
+# VS Code
+.vscode/
+
+# Generated code
+/generated-sources/
+/generated-test-sources/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+$RECYCLE.BIN/
+
+# Package artifacts
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Other build artifacts
+build/
+
+# Keep git metadata
+!.gitignore
